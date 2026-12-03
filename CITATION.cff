@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these verification scripts, please cite them using the metadata below."
+title: "An 86-Part Borsuk Cover in Eight Dimensions (Exact Rational Verification Scripts)"
+type: software
+authors:
+  - family-names: Tanaka
+    given-names: Toru
+    orcid: "https://orcid.org/0009-0000-1892-9641"
+repository-code: "https://github.com/truth-mines/borsuk-eight-dimensional-cover"
+license: MIT
+keywords:
+  - Borsuk problem
+  - Borsuk number
+  - eight-dimensional geometry
+  - Lassak lens
+  - spherical covering
+  - exact rational arithmetic
+  - discrete geometry
+references:
+  - type: article
+    title: "Novel upper bounds for Borsuk numbers from contact points and spherical partitions"
+    authors:
+      - family-names: Tolmachev
+        given-names: Alexander
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.16775"
+  - type: article
+    title: "An estimate concerning Borsuk partition problem"
+    authors:
+      - family-names: Lassak
+        given-names: Marek
+    year: 1982
+    journal: "Bulletin de l'Academie Polonaise des Sciences, Serie des Sciences Mathematiques"
+    volume: 30
+    issue: "9-10"
+    start: 449
+    end: 451

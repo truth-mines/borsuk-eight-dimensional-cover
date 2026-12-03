@@ -1,0 +1,70 @@
+{
+  "title": "An 86-Part Borsuk Cover in Eight Dimensions (Exact Rational Verification Scripts)",
+  "description": "Standalone exact-rational verification scripts proving that every bounded subset of Euclidean eight-space of positive diameter D can be partitioned into at most 86 subsets, each of squared diameter at most (599677/600000) D^2. In particular, the eight-dimensional Borsuk number satisfies b(8) <= 86 and the 86-part diameter constant satisfies d_{8,86} <= sqrt(599677/600000) < 0.999731. This improves Tolmachev's November 2026 upper bound b(8) <= 89 (arXiv:2611.16775) and Lassak's 1982 bound b(8) <= 129. The construction encloses a rescaled unit-diameter set in Lassak's lens L = B(0, 2/3) intersect B((2/3) e_8, 1) via Jung's theorem, splits L horizontally at height t = 81/200, partitions the upper cap into 8 regular-simplex normal cones in R^7 (inner-product bound -7/9), and partitions the lower layer into the 78 normal cones of {+- (59/25) e_i} union H_7 (inner-product bound -61/1000). The primary verifier (verify.py) checks both clipped 6-simplices (12 coordinate-region vertices and 15 half-cube vertices across all 225 ordered pairs), all three rational squared-diameter inequalities (1061/1125, 599677/600000, and 100951/101250), and six negative controls in exact Python fractions.Fraction arithmetic with zero third-party dependencies. A separately implemented script (independent.py) reproduces the construction from its geometric parameters across 61 positive checks and 15 negative controls. Verification scope: computer-verified exact finite rational proof in Python 3.10+ standard library; not formalized in Lean or another proof assistant.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Tanaka, Toru",
+      "orcid": "0009-0000-1892-9641"
+    }
+  ],
+  "keywords": [
+    "Borsuk problem",
+    "Borsuk number",
+    "Borsuk conjecture",
+    "eight-dimensional geometry",
+    "Lassak lens",
+    "spherical covering",
+    "exact rational arithmetic",
+    "discrete geometry",
+    "convex geometry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2611.16775",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/crll.1901.123.241",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/fm-20-1-177-190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/S0025579300015175",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BFb0089220",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0273-0979-1993-00398-7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00454-014-9579-4",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.37236/4069",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24734223",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
